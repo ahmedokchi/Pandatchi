@@ -82,7 +82,6 @@ Le projet a été mené comme le lancement d'un produit par une petite entrepris
 
 Les boutons utilisent les résistances de pull-up internes (`INPUT_PULLUP`) : il suffit de relier chaque bouton entre sa broche et la masse.
 
-> 📸 *Ajouter ici un schéma de câblage (Fritzing, Wokwi ou photo)* : `docs/wiring.png`
 
 ---
 
@@ -179,5 +178,5 @@ lib_deps =
 
 ## 👤 Auteur
 
-**Nada Shaala** : étudiante en cybersécurité à Guardia Cybersecurity School.
-Projet personnel réalisé avec un ESP32 pour découvrir la programmation embarquée.
+**Nada Shaala** 
+Projet réalisé avec un ESP32 pour découvrir la programmation embarquée.
